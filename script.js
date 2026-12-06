@@ -28,3 +28,11 @@ filterButtons.forEach((button) => {
 });
 
 // [FILL IN] Optional: Add extra interactive features below (e.g., an image lightbox or sold-out badge toggle)
+document.querySelectorAll(".dual-pay-btn").forEach((button) => {
+  button.addEventListener("click", () => {
+    const select = button.parentElement.querySelector(".price-select");
+    if (select && select.value) {
+      window.open(select.value, "_blank", "noopener");
+    }
+  });
+});

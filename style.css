@@ -280,6 +280,29 @@ body {
   flex: 1;
 }
 
+.dual-pay-bar {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.price-select {
+  padding: 0.65rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #ffffff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.dual-pay-btn {
+  flex: 1;
+  border: none;
+  cursor: pointer;
+}
+
 /* Services */
 .service-grid {
   display: grid;
